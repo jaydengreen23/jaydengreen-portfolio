@@ -3,8 +3,8 @@ const express = require('express');
 const mongoose = require('mongoose');
 const nodemailer = require('nodemailer');
 const bodyParser = require('body-parser');
-const Project = require('./models/Project');
-const Message = require('./models/Message');
+// const Project = require('./models/Project');
+// const Message = require('./models/Message');
 const path = require('path');
 
 const app = express();
